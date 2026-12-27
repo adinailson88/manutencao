@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 var PAINEL = 'https://script.google.com/macros/s/AKfycbyR9lRPNrvPmegfFOOJD9Y-X3x6AU6tKj3VEukq2m5JxzTTh61CrvnFEORltBcMmJN7/exec';
-// Aberto pelo ícone, mostra o painel em tela cheia. Aberto pelo navegador, mostra a instalação.
+// Aberto pelo ícone, mostra a versão pública do painel em tela cheia, sem usar conta do Google. Aberto pelo navegador, mostra a instalação.
 var APP = /[?&]abrir=1/.test(location.search);
 if (APP) document.documentElement.className = 'app';
 </script>
@@ -40,12 +40,12 @@ p{margin:20px 0 0;color:#475569;font-size:16px}
 <main>
 <img src="icone-512.png" alt="">
 <h1>Gerenciamento de Manutenção 2027</h1>
-<a id="abrir" href="https://script.google.com/macros/s/AKfycbyR9lRPNrvPmegfFOOJD9Y-X3x6AU6tKj3VEukq2m5JxzTTh61CrvnFEORltBcMmJN7/exec">Abrir o painel</a>
+<a id="abrir" href="./?abrir=1">Abrir o painel</a>
 <button id="instalar" type="button" hidden>Instalar no celular</button>
 <p id="dica"></p>
 </main>
 <p class="carga">Abrindo o painel…</p>
-<iframe id="painel" title="Gerenciamento de Manutenção 2027" allow="clipboard-write; geolocation"></iframe>
+<iframe id="painel" credentialless title="Gerenciamento de Manutenção 2027" allow="clipboard-write; geolocation"></iframe>
 <script>if (APP) document.getElementById('painel').src = PAINEL;</script>
 <script>
 var pedido = null, bt = document.getElementById('instalar'), dica = document.getElementById('dica');
