@@ -1,0 +1,31 @@
+{
+  "id": "/manutencao/",
+  "name": "Gerenciamento de Manutenção 2027",
+  "short_name": "Manutenção",
+  "lang": "pt-BR",
+  "start_url": "./?abrir=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#002878",
+  "theme_color": "#002878",
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icone-mascara-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
